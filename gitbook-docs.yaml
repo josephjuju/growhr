@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: GrowHR
+  structure:
+    - type: space
+      key: space-growhr
+      title: GrowHR
+      path: growhr
+      default: true
+      content:
+        directory: .
